@@ -1,9 +1,0 @@
-node_modules
-dist
-dist-ssr
-*.local
-*.log
-tmp-*/
-.vscode/*
-.idea
-.DS_Store
